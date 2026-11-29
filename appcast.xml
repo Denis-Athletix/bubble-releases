@@ -6,6 +6,25 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.11 (417)</title>
+      <pubDate>Sun, 29 Nov 2026 02:55:30 +0000</pubDate>
+      <sparkle:version>417</sparkle:version>
+      <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.11</h3>
+<ul>
+<li>Open a message without a flash of raw URLs while it loads. Switch between Chat and Standard views with the speech bubble and envelope icons.</li>
+<li>The contact panel starts closed for each conversation. Use the person icon in the reader to open it.</li>
+<li>Archive selected conversations without waiting for the mail server. They leave the Inbox immediately, and you can undo the action.</li>
+<li>The selection count stays on one line in narrow mailboxes. Additional actions are available in the More menu.</li>
+<li>Ask AI, AI recap, summaries and other AI controls share a lavender accent.</li>
+<li>Create or edit a signature with AI in Settings &gt; Signatures. Review and adjust the draft before saving. Editing keeps existing formatting, links and images.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.11-417/Bubble-0.1.11-417.zip" length="43313349" type="application/octet-stream" sparkle:edSignature="lp+Kbbe/KTt/2IpfELWrBUdmeTYtLi7rjEJoVeh14alZpdOogrDoFdLUj64YOCw8OWPgTVoXmJDZgZksCd3bDg=="/>
+    </item>
+    <item>
       <title>Version 0.1.10 (407)</title>
       <pubDate>Sat, 28 Nov 2026 09:01:03 +0000</pubDate>
       <sparkle:version>407</sparkle:version>
