@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.13 (423)</title>
+      <pubDate>Mon, 30 Nov 2026 06:25:17 +0000</pubDate>
+      <sparkle:version>423</sparkle:version>
+      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.13</h3>
+<ul>
+<li>Follow your day in the Today widget. A colored line advances between calendar events as time passes, and the current meeting is highlighted. Open an event for details or use Join when a meeting link is available.</li>
+<li>See tasks due today below your agenda and check them off from the widget.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.13-423/Bubble-0.1.13-423.zip" length="43429808" type="application/octet-stream" sparkle:edSignature="sK9jQ1xkwbwEBTRhYcvMdu5VvXZGv1X+Qmk5MbN5r/7iVFIkbe5viMgogsjU4d/0VCYlbU/tH6zySqZGGYPDBQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.12 (421)</title>
       <pubDate>Mon, 30 Nov 2026 00:54:10 +0000</pubDate>
       <sparkle:version>421</sparkle:version>
