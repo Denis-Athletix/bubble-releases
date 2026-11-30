@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.16 (430)</title>
+      <pubDate>Mon, 30 Nov 2026 22:46:43 +0000</pubDate>
+      <sparkle:version>430</sparkle:version>
+      <sparkle:shortVersionString>0.1.16</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.16</h3>
+<ul>
+<li>The date stays at the top as you scroll through mail. The next day’s heading pushes it out of the way in both list layouts.</li>
+<li>The message list has more space along its sides. Opening a visible message keeps your place without an extra scroll animation.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.16-430/Bubble-0.1.16-430.zip" length="43548101" type="application/octet-stream" sparkle:edSignature="jTZPad2uvgeFphG3VlP5UwtZGTZ50FGMi/7aVvSG6x0h5wgr20qCbQpKwt8yelnNZBDbZIF2xX1EfR8wTkw6Bg=="/>
+    </item>
+    <item>
       <title>Version 0.1.15 (428)</title>
       <pubDate>Mon, 30 Nov 2026 22:06:36 +0000</pubDate>
       <sparkle:version>428</sparkle:version>
