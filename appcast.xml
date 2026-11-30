@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.17 (435)</title>
+      <pubDate>Mon, 30 Nov 2026 23:46:34 +0000</pubDate>
+      <sparkle:version>435</sparkle:version>
+      <sparkle:shortVersionString>0.1.17</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.17</h3>
+<ul>
+<li>The Today widget fills its calendar line from midnight. The pink Today dot connects to the first event, and the moving tip fades gently as time passes between events.</li>
+<li>Hovering over a message now gives the row rounded corners in both list layouts. Quick actions appear without an outline.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.17-435/Bubble-0.1.17-435.zip" length="43549896" type="application/octet-stream" sparkle:edSignature="gqgK/VM87AcW/+uGzw88HNuOso1NaIuwcgEkKYGKBQc0RepAPc5GnFb8C+OuvrwQAlTAAKWYv56WQV65SrPDDA=="/>
+    </item>
+    <item>
       <title>Version 0.1.16 (430)</title>
       <pubDate>Mon, 30 Nov 2026 22:46:43 +0000</pubDate>
       <sparkle:version>430</sparkle:version>
