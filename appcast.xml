@@ -6,6 +6,20 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.12 (421)</title>
+      <pubDate>Mon, 30 Nov 2026 00:54:10 +0000</pubDate>
+      <sparkle:version>421</sparkle:version>
+      <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.12</h3>
+<ul>
+<li>In Chat and Standard views, the inline reply editor now closes as soon as your reply enters the Undo Send countdown. Click Undo to reopen the draft and keep editing.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.12-421/Bubble-0.1.12-421.zip" length="43344418" type="application/octet-stream" sparkle:edSignature="v7peXtYScCs4ejrC3zr888jAtSOIr34uWyxT4+33MzQ81aqxIlIwEZWmc5YTUocHskHg7jE9UcwNzJFriu2sCw=="/>
+    </item>
+    <item>
       <title>Version 0.1.11 (417)</title>
       <pubDate>Sun, 29 Nov 2026 02:55:30 +0000</pubDate>
       <sparkle:version>417</sparkle:version>
