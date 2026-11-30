@@ -6,6 +6,20 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.15 (428)</title>
+      <pubDate>Mon, 30 Nov 2026 22:06:36 +0000</pubDate>
+      <sparkle:version>428</sparkle:version>
+      <sparkle:shortVersionString>0.1.15</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.15</h3>
+<ul>
+<li>The Inbox message list and widget cards now match the Today calendar card in both light and dark themes.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.15-428/Bubble-0.1.15-428.zip" length="43512168" type="application/octet-stream" sparkle:edSignature="q/fuKjtJjtlWLJnz8SW+hzOPn1aXrHj+L0XPhVC04Ur5YOM9DDiCPihVrF638gXcdqzIFv8q92fxtN725ceTCg=="/>
+    </item>
+    <item>
       <title>Version 0.1.14 (426)</title>
       <pubDate>Mon, 30 Nov 2026 20:49:44 +0000</pubDate>
       <sparkle:version>426</sparkle:version>
