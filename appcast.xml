@@ -6,6 +6,24 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.18 (459)</title>
+      <pubDate>Tue, 01 Dec 2026 03:10:05 +0000</pubDate>
+      <sparkle:version>459</sparkle:version>
+      <sparkle:shortVersionString>0.1.18</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.18</h3>
+<ul>
+<li>Press Command-Z after archiving to return a conversation or a batch of conversations to the Inbox. Undo still works after the on-screen prompt disappears.</li>
+<li>Pull down at the top of the mail list to refresh. Messages follow the gesture while a small indicator shows progress.</li>
+<li>Copy an entire email as an image from its message menu in Chat or Standard view, including content below the fold.</li>
+<li>Bubble opens with its own splash screen and remembers the display where you last used the main window.</li>
+<li>Mail rows have softer account colors, and pinned date headers cover the rows beneath them. The Today calendar keeps its progress line visible on hover and fades its tip.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.18-459/Bubble-0.1.18-459.zip" length="43842770" type="application/octet-stream" sparkle:edSignature="kcjrz3loyKrlij3pKtNL+/7Ki5jRIDQ6aiTbALknhA70IBL88dlihxP2o897aypifidFtRaH+ubdUl1Ao3ntDQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.17 (435)</title>
       <pubDate>Mon, 30 Nov 2026 23:46:34 +0000</pubDate>
       <sparkle:version>435</sparkle:version>
