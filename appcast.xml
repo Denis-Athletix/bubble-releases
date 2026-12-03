@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.20 (595)</title>
+      <pubDate>Thu, 03 Dec 2026 22:14:25 +0000</pubDate>
+      <sparkle:version>595</sparkle:version>
+      <sparkle:shortVersionString>0.1.20</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.20</h3>
+<ul>
+<li>Hover over Ask AI in the bottom-right corner to see suggested questions.</li>
+<li>Fixed the conversation view so it displays the next conversation after you archive one.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.20-595/Bubble-0.1.20-595.zip" length="46625120" type="application/octet-stream" sparkle:edSignature="GUC5Fa6RcK/qk34UdJZXsJZrDM5y3aQSlZ+X7z6PB+bz1jE0NhALpV/5g3JIjHrkeSHoCkS5dp3v80857q2IAw=="/>
+    </item>
+    <item>
       <title>Version 0.1.18 (459)</title>
       <pubDate>Tue, 01 Dec 2026 03:10:05 +0000</pubDate>
       <sparkle:version>459</sparkle:version>
