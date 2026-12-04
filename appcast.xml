@@ -6,6 +6,22 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.21 (601)</title>
+      <pubDate>Fri, 04 Dec 2026 12:17:06 +0000</pubDate>
+      <sparkle:version>601</sparkle:version>
+      <sparkle:shortVersionString>0.1.21</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.21</h3>
+<ul>
+<li>The Inbox opens faster: the first messages appear right away while the rest load.</li>
+<li>The sidebar updates with less work after each sync, so counts and labels stay responsive.</li>
+<li>Message bodies from Gmail download several at a time.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.21-601/Bubble-0.1.21-601.zip" length="46685787" type="application/octet-stream" sparkle:edSignature="lF37BY0fx5CUH1FOY+gn3bs5pDkGPhWY8dIAtJOdUs0gcyrrEsYa98aM+6jTw43DQUIUaUdX7BMHrv7zu4gQCw=="/>
+    </item>
+    <item>
       <title>Version 0.1.20 (595)</title>
       <pubDate>Thu, 03 Dec 2026 22:14:25 +0000</pubDate>
       <sparkle:version>595</sparkle:version>
