@@ -6,6 +6,28 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.22 (715)</title>
+      <pubDate>Tue, 08 Dec 2026 12:31:47 +0000</pubDate>
+      <sparkle:version>715</sparkle:version>
+      <sparkle:shortVersionString>0.1.22</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.22</h3>
+<ul>
+<li><b>New app icon</b>: a glass bubble with an envelope on a dark tile.</li>
+<li>A calmer main window: one accent color, no borders around panes and cards, a quieter sidebar and right column, and the same dark background on every page.</li>
+<li>Page headers sit above the content on every page, like the Inbox, and the right column keeps one width everywhere.</li>
+<li><b>Shared mailbox</b>: share conversations with your team, comment with @mentions and get notified when someone mentions you, on Mac and iPhone.</li>
+<li>Replies start with a "Hi {first name}," greeting.</li>
+<li>Closing the window now hides it; the Dock icon, Cmd-Tab and Window &gt; Bubble bring it back.</li>
+<li>Mail previews show link titles instead of long raw URLs.</li>
+<li>The assistant is now called Bub AI.</li>
+<li>On iPhone, links in mail are checked before they open.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.22-715/Bubble-0.1.22-715.zip" length="48484626" type="application/octet-stream" sparkle:edSignature="q12Jt1Ng2pYR7Q0I/fwOgCNZ41z8wgjMHwqJIVlZZSUA8pm9oVvINyWhfsNCG77ui6IOrKUhA5b6OTME+GJcCw=="/>
+    </item>
+    <item>
       <title>Version 0.1.21 (601)</title>
       <pubDate>Fri, 04 Dec 2026 12:17:06 +0000</pubDate>
       <sparkle:version>601</sparkle:version>
