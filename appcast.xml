@@ -6,6 +6,23 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.25 (783)</title>
+      <pubDate>Thu, 10 Dec 2026 01:08:21 +0000</pubDate>
+      <sparkle:version>783</sparkle:version>
+      <sparkle:shortVersionString>0.1.25</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.25</h3>
+<ul>
+<li><b>Welcome</b>: a new first-run setup walks through notifications, contacts, calendar and adding your first account. People who already have an account skip it.</li>
+<li>The default accent is now blue, matching the app icon. If you picked an accent yourself, violet included, it stays.</li>
+<li>Light mode now has the same split as dark mode: the sidebar and toolbar are soft grey, and the mail list and widgets stay white.</li>
+<li>The "Ask Bub AI anything…" pill is hidden while a web app from the Apps rail is open, so it no longer covers that site.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.25-783/Bubble-0.1.25-783.zip" length="48805724" type="application/octet-stream" sparkle:edSignature="aETdROVkddnjy3QeiNAlpJm4V+StVW60vAVhpi3Sn7nbbXo8sqzopEMAdmsTV6w2LtAZTkav4ZAdFfySWhf9BA=="/>
+    </item>
+    <item>
       <title>Version 0.1.24 (733)</title>
       <pubDate>Wed, 09 Dec 2026 03:18:10 +0000</pubDate>
       <sparkle:version>733</sparkle:version>
