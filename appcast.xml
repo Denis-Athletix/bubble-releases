@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.26 (790)</title>
+      <pubDate>Fri, 11 Dec 2026 07:20:10 +0000</pubDate>
+      <sparkle:version>790</sparkle:version>
+      <sparkle:shortVersionString>0.1.26</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.26</h3>
+<ul>
+<li>Drive in the Google widget now opens in the account you picked, not in another signed-in account.</li>
+<li>Messages from web apps in the Apps rail no longer pop up while you work elsewhere. A web app that is waiting gets a small dot on its icon and its tab, and the message shows when you open it. Messages are also held while Bubble is locked.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.26-790/Bubble-0.1.26-790.zip" length="48860902" type="application/octet-stream" sparkle:edSignature="JQU7hXIr8gwkrIt8lcxuW8MfDJlE4tqciTBKJOyy8odPqkC3DwsiojUPq3pNivyGXBSkqjMQS+fJzNHfad1NDw=="/>
+    </item>
+    <item>
       <title>Version 0.1.25 (783)</title>
       <pubDate>Thu, 10 Dec 2026 01:08:21 +0000</pubDate>
       <sparkle:version>783</sparkle:version>
