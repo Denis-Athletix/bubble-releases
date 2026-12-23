@@ -6,6 +6,28 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.28 (886)</title>
+      <pubDate>Wed, 23 Dec 2026 02:33:05 +0000</pubDate>
+      <sparkle:version>886</sparkle:version>
+      <sparkle:shortVersionString>0.1.28</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <sparkle:channel>beta</sparkle:channel>
+      <description><![CDATA[
+<h3>Bubble 0.1.28</h3>
+<ul>
+<li>Retry incomplete searches, clear active filters and check which mailbox you are searching.</li>
+<li>Review recipient changes when switching between Reply and Reply All.</li>
+<li>Recover drafts after a failed save and retry individual attachments.</li>
+<li>Check recipients, full messages and affected conversations before approving actions in Ask Bub AI.</li>
+<li>Schedule events in 15-minute steps and expand busy all-day lists.</li>
+<li>Save subtasks together with task edits and spot overdue deadlines on the board.</li>
+<li>Choose the matching contact address and return to the selected person after reading mail.</li>
+<li>Undo template deletion and review affected tasks before removing a column.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.28-886/Bubble-0.1.28-886.zip" length="50678079" type="application/octet-stream" sparkle:edSignature="pvxJe2j2NvkeJ+iBYm2DoJSU4bpLjyuSLrGb2Z3jEGtFxgDmF3xIfb5DuOsr2HwB0ztAoS0I/NoGvdYDPz8KDA=="/>
+    </item>
+    <item>
       <title>Version 0.1.26 (790)</title>
       <pubDate>Fri, 11 Dec 2026 07:20:10 +0000</pubDate>
       <sparkle:version>790</sparkle:version>
