@@ -6,6 +6,25 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.31 (923)</title>
+      <pubDate>Sun, 27 Dec 2026 01:59:47 +0000</pubDate>
+      <sparkle:version>923</sparkle:version>
+      <sparkle:shortVersionString>0.1.31</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.31</h3>
+<ul>
+<li>Undo <b>Trash all</b> for a sender. Conversations return from Trash, and snoozed ones stay snoozed.</li>
+<li>Press Command-Z to undo your last <b>Archive all</b> or <b>Trash all</b>.</li>
+<li>Keep the mail list readable in a narrow window. Widgets hide and can open over the list.</li>
+<li>Read labels and first-run account buttons more easily.</li>
+<li>Reach the end of lists and messages without the Ask Bub AI button covering them.</li>
+<li>Hear clear names for icon buttons in VoiceOver.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.31-923/Bubble-0.1.31-923.zip" length="50943604" type="application/octet-stream" sparkle:edSignature="bQ2dP1WChQ3PaQ3pay7SqoskKmqb8tOnGVN+wrjbn3j+1fDP6yPA5CedVBRxD19pvkKq7d0ccm2GFnJXSbWvAw=="/>
+    </item>
+    <item>
       <title>Version 0.1.30 (899)</title>
       <pubDate>Wed, 23 Dec 2026 04:56:00 +0000</pubDate>
       <sparkle:version>899</sparkle:version>
