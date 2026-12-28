@@ -6,6 +6,22 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.32 (927)</title>
+      <pubDate>Mon, 28 Dec 2026 03:18:19 +0000</pubDate>
+      <sparkle:version>927</sparkle:version>
+      <sparkle:shortVersionString>0.1.32</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.32</h3>
+<ul>
+<li>Share one email with anyone through an encrypted link. Open the email's menu and choose <b>Share by link</b>. You need to be signed in to Bubble Teams.</li>
+<li>Choose when a link expires. See your active links or disable one in Teams Settings, under <b>Shared links</b>.</li>
+<li>See the first emails in <b>Smart</b> and <b>Priority</b> sooner when your Inbox is large.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.32-927/Bubble-0.1.32-927.zip" length="51467471" type="application/octet-stream" sparkle:edSignature="qLoIZ0BJzP6NTjTnkrm6T3mobFkZxpkusLJZX9zA+VAKK0cEkRtObOInF4ey5CI+DeW0USCk4ZKRtOGEekFIDA=="/>
+    </item>
+    <item>
       <title>Version 0.1.31 (923)</title>
       <pubDate>Sun, 27 Dec 2026 01:59:47 +0000</pubDate>
       <sparkle:version>923</sparkle:version>
