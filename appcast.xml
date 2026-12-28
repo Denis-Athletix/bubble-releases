@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.33 (941)</title>
+      <pubDate>Mon, 28 Dec 2026 22:16:06 +0000</pubDate>
+      <sparkle:version>941</sparkle:version>
+      <sparkle:shortVersionString>0.1.33</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.33</h3>
+<ul>
+<li>See label names right in the inbox, as grey pills with a colored dot. If some don't fit, click <b>+N</b> for the full list.</li>
+<li>Read secondary text, warnings and teal buttons more easily in light mode, and the update button in dark mode.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.33-941/Bubble-0.1.33-941.zip" length="51501716" type="application/octet-stream" sparkle:edSignature="N57oROkPUl6toUDNTCfLTQjhsgi0ogcN5IIUsmDeIOG68ADBsuC+5DmG3mya5aFhO9e2qirbQGOwZY2odRySCg=="/>
+    </item>
+    <item>
       <title>Version 0.1.32 (927)</title>
       <pubDate>Mon, 28 Dec 2026 03:18:19 +0000</pubDate>
       <sparkle:version>927</sparkle:version>
