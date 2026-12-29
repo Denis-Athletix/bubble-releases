@@ -6,6 +6,23 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.34 (950)</title>
+      <pubDate>Tue, 29 Dec 2026 02:00:26 +0000</pubDate>
+      <sparkle:version>950</sparkle:version>
+      <sparkle:shortVersionString>0.1.34</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.34</h3>
+<ul>
+<li>Bubble for Mac has a cleaner look, with one flat background, rounded tabs and a full-width <b>New message</b> button at the top of the sidebar.</li>
+<li>The calendar has its own sidebar. Add or describe an event, pick a day, and see upcoming events and to-dos due. You can also choose which calendars to show.</li>
+<li>Accepted events are now solid blocks. Tentative and unanswered ones have a dashed outline, and declined ones are crossed out.</li>
+<li>Calendar search is now behind the search icon, and <b>Reload Calendars</b> is in the calendar settings menu.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.34-950/Bubble-0.1.34-950.zip" length="51678853" type="application/octet-stream" sparkle:edSignature="jeHijOGnptqEVdiJ0o7Eqee6PULkjnvsTyvgQ9PA1451uFxx1FBiFV1u1HaaEWXJeTcdB+VWyp2iGzReHxyeAA=="/>
+    </item>
+    <item>
       <title>Version 0.1.33 (941)</title>
       <pubDate>Mon, 28 Dec 2026 22:16:06 +0000</pubDate>
       <sparkle:version>941</sparkle:version>
