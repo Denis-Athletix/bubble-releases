@@ -6,6 +6,25 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.35 (999)</title>
+      <pubDate>Tue, 29 Dec 2026 10:12:25 +0000</pubDate>
+      <sparkle:version>999</sparkle:version>
+      <sparkle:shortVersionString>0.1.35</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.35</h3>
+<ul>
+<li>Switching between Email, Tasks and Calendar is faster, and Bubble keeps your place in the mail list.</li>
+<li>Long mail lists load as you scroll, so large inboxes take less work to update. In <b>Priority</b>, some older threads now appear when you scroll to them instead of at the top.</li>
+<li>To-do is now called <b>Tasks</b>. Your tasks and columns are unchanged.</li>
+<li>Task, event and other windows have a simpler, consistent look, and there is a new month picker for due dates, events, snooze and send later.</li>
+<li>The <b>Ask Bub AI</b> button no longer covers the reply field on a person's page or the last weeks of the month calendar, and long subjects no longer push the contact panel out of a small window.</li>
+<li>While an account syncs for the first time, Bubble says so instead of showing "All caught up".</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.35-999/Bubble-0.1.35-999.zip" length="52222772" type="application/octet-stream" sparkle:edSignature="hjqBVGCJaYMaeyy4EM2xcYDnwalJ1NGkfjlScJq0JUx0DcRLSpFBrOTpyr21zg4tFSKulf5yrJNj0jtoe3vFBg=="/>
+    </item>
+    <item>
       <title>Version 0.1.34 (950)</title>
       <pubDate>Tue, 29 Dec 2026 02:00:26 +0000</pubDate>
       <sparkle:version>950</sparkle:version>
