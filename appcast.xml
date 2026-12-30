@@ -6,6 +6,24 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.36 (1026)</title>
+      <pubDate>Wed, 30 Dec 2026 01:30:38 +0000</pubDate>
+      <sparkle:version>1026</sparkle:version>
+      <sparkle:shortVersionString>0.1.36</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.36</h3>
+<ul>
+<li>The open email has a new, calmer layout. The title, messages and reply share one centered column, and older messages are single rows you can open.</li>
+<li>In long conversations, the middle folds behind <b>Show hidden messages</b>. Unread messages stay visible.</li>
+<li>The reply field is now one line at the bottom. Click it or press <code>R</code> to write. Closing it keeps your text and files.</li>
+<li><b>Reply</b> and <b>Forward</b> are in the header of the last message.</li>
+<li>If Bubble isn't connected to the account you send from, it now names that account and keeps your draft on this Mac.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.36-1026/Bubble-0.1.36-1026.zip" length="52528849" type="application/octet-stream" sparkle:edSignature="VTkuhyzqhZaQopXsiFeD1RkvYMoIl+audGYcxZUnmRt1EJxZoELwcUus/Sc7zv/PXPkjgC+Vv9CIdp4wk0wOCw=="/>
+    </item>
+    <item>
       <title>Version 0.1.35 (999)</title>
       <pubDate>Tue, 29 Dec 2026 10:12:25 +0000</pubDate>
       <sparkle:version>999</sparkle:version>
