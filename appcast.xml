@@ -6,6 +6,29 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.39 (1187)</title>
+      <pubDate>Wed, 30 Dec 2026 12:01:29 +0000</pubDate>
+      <sparkle:version>1187</sparkle:version>
+      <sparkle:shortVersionString>0.1.39</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.39</h3>
+<ul>
+<li><b>Morning summary from Bub AI.</b> See who waits for your reply, who has not answered you, and today's calendar and tasks, with drafts ready. Nothing is sent until you press Send. Bub asks before turning it on.</li>
+<li><b>Change settings by asking.</b> Tell Bub AI what to change in Bubble. Simple changes can be undone, and it asks first before anything you can't take back.</li>
+<li><b>Bub AI tells you about problems</b>, such as an account that needs you to sign in again, with a button to fix it. Choose what it tells you in Settings &gt; Bub AI.</li>
+<li><b>Bub AI has a face.</b> Its new icon, a blue bubble with eyes that follow the pointer, marks AI actions across the app, such as Summarize, Draft reply, Write with AI and Recap. AI buttons and the Ask Bub AI field have a light blue tone.</li>
+<li><b>Birthday greetings.</b> The AI button in the Birthdays widget writes a personal greeting from your mail with that person, in the language you write to each other. You check it and send it.</li>
+<li><b>Companies in Contacts.</b> Pick a company in the sidebar to see only its people.</li>
+<li><b>Less stutter</b> when you open and close emails and Settings, and no jump when you switch between emails.</li>
+<li><b>Teams and comments</b> have the same look as the rest of Bubble. In a shared conversation, Comment and Reply are now two tabs in one place.</li>
+<li><b>Settings pages</b> are grouped into Personal, Mail, Workspace and AI.</li>
+<li>Blue and violet calendar events now have white text.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.39-1187/Bubble-0.1.39-1187.zip" length="55313709" type="application/octet-stream" sparkle:edSignature="Q7gMOfhZteoCRVL2dbTRecSurzisKsxfRyK1q6iU6wNipxp7G4o9Ab+EXW1b3E+vMO3tMDUcqE5HRifuf4oGBA=="/>
+    </item>
+    <item>
       <title>Version 0.1.38 (1098)</title>
       <pubDate>Wed, 30 Dec 2026 05:16:37 +0000</pubDate>
       <sparkle:version>1098</sparkle:version>
