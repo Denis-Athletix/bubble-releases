@@ -6,6 +6,26 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.38 (1098)</title>
+      <pubDate>Wed, 30 Dec 2026 05:16:37 +0000</pubDate>
+      <sparkle:version>1098</sparkle:version>
+      <sparkle:shortVersionString>0.1.38</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.38</h3>
+<ul>
+<li><b>Dictate replies</b> with the mic button. The words appear in the reply as you speak. Settings &gt; General offers a 40 MB speech model that understands English, Russian and Ukrainian and keeps the audio on your Mac.</li>
+<li><b>The New message window</b> has a new design with a mic and Write with AI. In an empty message, say or type what the email should be about and AI writes it. Attached files stay in view.</li>
+<li><b>Birthdays</b>, a new widget, shows contacts with a birthday in the next 30 days. Click one to write to them.</li>
+<li>The sidebar, page and widgets now sit in <b>separate panels</b>.</li>
+<li><b>Clearer layers.</b> Ask AI now stands out from your mail, which dims beside it. Settings opens in the middle of the window, and the window blurs softly behind Settings, new messages and the command palette.</li>
+<li>Bubble has <b>one new blue</b> for buttons, links, AI and the app icon. It no longer changes with the account you open. If you chose teal or violet, you keep it.</li>
+<li>Turning on the <b>Tasks</b> widget in the Widgets menu now always shows it.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.38-1098/Bubble-0.1.38-1098.zip" length="54014268" type="application/octet-stream" sparkle:edSignature="xlGbcN9LKwfSwvMKXmW6zRY9SeKOlD43PHo+DY+kJdK95fORanWilrj7h3/KtxARZ47W+RxJ+pchECPda/N2Cg=="/>
+    </item>
+    <item>
       <title>Version 0.1.37 (1051)</title>
       <pubDate>Wed, 30 Dec 2026 02:26:32 +0000</pubDate>
       <sparkle:version>1051</sparkle:version>
