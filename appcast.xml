@@ -6,6 +6,21 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.37 (1051)</title>
+      <pubDate>Wed, 30 Dec 2026 02:26:32 +0000</pubDate>
+      <sparkle:version>1051</sparkle:version>
+      <sparkle:shortVersionString>0.1.37</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.37</h3>
+<ul>
+<li>When you forward an email, <b>Send</b> now waits until its text and attachments have loaded, so the email no longer goes out without them.</li>
+<li>If an attachment can't be loaded, Bubble tells you and you decide whether to send without it.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.37-1051/Bubble-0.1.37-1051.zip" length="52569591" type="application/octet-stream" sparkle:edSignature="kdDA5MCiTUaCnaupJJquxdyIntuoeoY8FG6U+VXYYfEBt5pLTnsXDBaiPN6JGK8UfCrrMZvcAQjxbW+3tbTBDQ=="/>
+    </item>
+    <item>
       <title>Version 0.1.36 (1026)</title>
       <pubDate>Wed, 30 Dec 2026 01:30:38 +0000</pubDate>
       <sparkle:version>1026</sparkle:version>
