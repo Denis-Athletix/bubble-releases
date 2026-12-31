@@ -6,6 +6,20 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.41 (1224)</title>
+      <pubDate>Thu, 31 Dec 2026 04:26:03 +0000</pubDate>
+      <sparkle:version>1224</sparkle:version>
+      <sparkle:shortVersionString>0.1.41</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.41</h3>
+<ul>
+<li><b>You hear about new versions sooner.</b> Bubble now looks for an update every hour and when you come back to it, not once a day. When there is one, a card at the bottom left offers to restart and update.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.41-1224/Bubble-0.1.41-1224.zip" length="55578904" type="application/octet-stream" sparkle:edSignature="SGPL5Pz6HItaDcS7kv55FxVwwNKMUywqAfQCehkvjdT/3hX0XGBLuPyM3o8GKGmK33JLG20DEmtNYP0TFm92Dg=="/>
+    </item>
+    <item>
       <title>Version 0.1.40 (1220)</title>
       <pubDate>Thu, 31 Dec 2026 03:42:21 +0000</pubDate>
       <sparkle:version>1220</sparkle:version>
