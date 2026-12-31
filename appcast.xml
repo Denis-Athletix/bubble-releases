@@ -6,6 +6,23 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.40 (1220)</title>
+      <pubDate>Thu, 31 Dec 2026 03:42:21 +0000</pubDate>
+      <sparkle:version>1220</sparkle:version>
+      <sparkle:shortVersionString>0.1.40</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.40</h3>
+<ul>
+<li><b>New message window.</b> It is compact and grows with your text. The sender and each recipient show as a name with a picture, and the subject is the title above the text.</li>
+<li><b>Fewer buttons when you write.</b> Write with AI and dictation are at the left; attach, image, formatting, send later and Send are at the right. Emoji, templates, availability, signatures, grammar, translation and the no-reply reminder are in the <b>+</b> menu.</li>
+<li><b>Unfinished addresses are caught.</b> If a recipient isn't a complete address, Bubble marks it and doesn't send until you fix or remove it.</li>
+<li><b>Company logos in Contacts.</b> Companies in the sidebar show their logo, found automatically. To turn this off, use the setting "Load sender logos and photos from the web".</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.40-1220/Bubble-0.1.40-1220.zip" length="55572495" type="application/octet-stream" sparkle:edSignature="KbflejoZW3ef7S0s+vDG+rAToTY1uZB1sGHpm6H9ghc7EdoOKfsXNPeZR4k22pY5wPUGoOT+k4OJYEOMQWeYCA=="/>
+    </item>
+    <item>
       <title>Version 0.1.39 (1187)</title>
       <pubDate>Wed, 30 Dec 2026 12:01:29 +0000</pubDate>
       <sparkle:version>1187</sparkle:version>
