@@ -6,6 +6,23 @@
     <description>Most recent updates to Bubble</description>
     <language>en</language>
     <item>
+      <title>Version 0.1.42 (1261)</title>
+      <pubDate>Fri, 01 Jan 2027 22:14:15 +0000</pubDate>
+      <sparkle:version>1261</sparkle:version>
+      <sparkle:shortVersionString>0.1.42</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>15.0</sparkle:minimumSystemVersion>
+      <description><![CDATA[
+<h3>Bubble 0.1.42</h3>
+<ul>
+<li><b>Team chat next to the emails.</b> When a conversation is shared with your team, comments now have their own panel at the right, apart from your email replies. Bub AI is the second tab there.</li>
+<li><b>Your team in the sidebar.</b> See who is in the team, and open Shared emails and Mentions with their unread counts. The mail list shows the latest comment on a shared conversation.</li>
+<li><b>Recording in the notch.</b> While a meeting is being recorded, a timer and a Stop button stay beside the notch, or in the middle of the menu bar on a Mac without one.</li>
+<li><b>New Meeting recordings window.</b> It follows your theme and accent color, groups recordings by day and puts action points before the transcript.</li>
+</ul>
+      ]]></description>
+      <enclosure url="https://github.com/Denis-Athletix/bubble-releases/releases/download/v0.1.42-1261/Bubble-0.1.42-1261.zip" length="56012673" type="application/octet-stream" sparkle:edSignature="EmIjmnMzxKuHdiRTX0ivstXisPi5tCXMHM1DoVvO5hbIwEbCo0trH3+wOM6OZn9aNvnjvwgM3xpBrxt7wm23BA=="/>
+    </item>
+    <item>
       <title>Version 0.1.41 (1224)</title>
       <pubDate>Thu, 31 Dec 2026 04:26:03 +0000</pubDate>
       <sparkle:version>1224</sparkle:version>
